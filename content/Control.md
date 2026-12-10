@@ -1,6 +1,6 @@
 ---
 Type: "Tema"
-Full Text: "[[Ingeniería Matemática]] [[Programación Lineal]] [[Optimización No Lineal]] [[Modelación Experimental - Identificación de Sistema Discreto]]"
+Full Text: " De la ingeniería de Control [[Ingeniería Matemática]] [[Programación Lineal]] [[Optimización No Lineal]] [[Modelación Experimental - Identificación de Sistema Discreto]]"
 ---
 
 [[Ingeniería Matemática]] [[Programación Lineal]] [[Optimización No Lineal]] [[Modelación Experimental - Identificación de Sistema Discreto]]
