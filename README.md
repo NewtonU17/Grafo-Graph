@@ -1,7 +1,14 @@
 # Grafo-Graph
 Link: https://newtonu17.github.io/Grafo-Graph/
+Proyectos: https://newtonu17.github.io/Grafo-Graph/tags/project
 
-Done used external builder Quartz
+Done used external builder Quartz and forked modifications.
+
+Graph view
+<img width="978" height="663" alt="Captura de pantalla 2026-12-11 184113" src="https://github.com/user-attachments/assets/0a009cc0-2c67-4733-9bfe-f83e1320916b" />
+
+
+
 
 # Quartz v5
 
