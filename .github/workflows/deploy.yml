@@ -36,6 +36,13 @@ jobs:
       - name: Install Quartz plugins
         run: npx quartz plugin install --from-config
 
+      - name: Debug graph plugin build
+        run: |
+          echo "Checking installed graph plugin..."
+          ls -la .quartz/plugins/graph
+          cd .quartz/plugins/graph
+          npm run build
+
       - name: Build Quartz
         run: npx quartz build
 
